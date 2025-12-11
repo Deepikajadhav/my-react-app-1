@@ -19,8 +19,7 @@ export default function Countries() {
       }
     };  
       fetchCountries();  //callingfunction
-  }, []);
-
+  }, []); 
 
       return (
       <div style={{display: "flex", gap: "12px",flexWrap: "wrap"
@@ -29,7 +28,8 @@ export default function Countries() {
         {country.map((item) => (
             <Card flag={item.flag} name ={item.name} key={item.abbr}/>
             
-        ))}  </div> 
+        ))} 
+        </div> 
   );
         
  }
